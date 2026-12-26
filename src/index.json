@@ -1,0 +1,49 @@
+{
+  "docs": [
+    {
+      "id": "F2",
+      "title": "Duplicate payment",
+      "book": "Applicant service guide",
+      "file": "Service desk reference",
+      "owner": "Accounts",
+      "date": "2026-03-01",
+      "body": "Report both payment references through Payment help. Accounts will check the ledger. Do not pay again while the review is open."
+    },
+    {
+      "id": "F3",
+      "title": "Withdrawal request",
+      "book": "Applicant service guide",
+      "file": "Service desk reference",
+      "owner": "Accounts",
+      "date": "2026-03-01",
+      "body": "Request a withdrawal in the portal. Accounts must check the dates before a refund can be considered."
+    },
+    {
+      "id": "A3",
+      "title": "Offer extension",
+      "book": "Applicant service guide",
+      "file": "Service desk reference",
+      "owner": "Admissions",
+      "date": "2026-03-01",
+      "body": "Accept your offer within seven days. An extension needs written approval from the admissions chair."
+    },
+    {
+      "id": "A4",
+      "title": "Deferred entry",
+      "book": "Applicant service guide",
+      "file": "Service desk reference",
+      "owner": "Admissions",
+      "date": "2026-03-01",
+      "body": "Submit a request to the admissions chair before orientation. Approval is discretionary."
+    },
+    {
+      "id": "H1",
+      "title": "Housing request",
+      "book": "Applicant service guide",
+      "file": "Service desk reference",
+      "owner": "Residence office",
+      "date": "2026-03-01",
+      "body": "Confirm your seat before applying through the housing portal. Room allocation depends on availability."
+    }
+  ]
+}
